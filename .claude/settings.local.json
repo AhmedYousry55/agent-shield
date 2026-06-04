@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn compile:*)",
+      "Bash(mvn validate:*)",
+      "Bash(mvn test:*)",
+      "Bash(mvn verify:*)",
+      "Bash(grep:*)",
+      "Bash(mvn clean:*)",
+      "Bash(java:*)",
+      "Bash(node:*)",
+      "Bash(for dir:*)",
+      "Bash(do echo:*)",
+      "Read(//d/agent-sheild/agent-shield-identity/src/main/java/com/agentshield/identity/**)",
+      "Bash(done)",
+      "Bash(mvn install:*)",
+      "Bash(xargs wc:*)",
+      "Bash(python3:*)",
+      "Bash(git config:*)",
+      "Bash(gpg --version)",
+      "Bash(gpg:*)",
+      "Bash(mvn help:describe -Dplugin=org.sonatype.central:central-publishing-maven-plugin:0.7.0 -Ddetail)",
+      "Bash(mvn org.sonatype.central:central-publishing-maven-plugin:0.7.0:help -Ddetail -Dgoal=publish)",
+      "Bash(git add *)"
+    ]
+  }
+}
